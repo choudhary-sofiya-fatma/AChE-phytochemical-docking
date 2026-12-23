@@ -1,0 +1,21 @@
+
+MOLECULAR DOCKING VALIDATION BY REDOCKING
+
+Target Protein: Acetylcholinesterase (AChE)
+PDB ID: 4EY7
+
+Reference Ligand: Donepezil (E20)
+Redocked Ligand: Pose 1
+Redocked Ligand File: redocked_donepezil_ligand_1.pdbqt
+
+Number of Matched Atoms: 28
+
+RMSD Method: PyMOL rms_cur
+RMSD Value: 0.383 Å
+
+Validation Criteria: RMSD ≤ 2.0 Å
+
+Conclusion:
+The redocked donepezil ligand showed close
+reproduction of the original co-crystallised
+binding pose, indicating successful redocking.
