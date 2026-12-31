@@ -1,0 +1,45 @@
+# WITHANOLIDE A–AChE INTERACTION ANALYSIS
+
+**Target Protein:** Acetylcholinesterase (AChE)  
+**PDB ID:** 4EY7  
+**Receptor:** Chain A  
+**Ligand:** Withanolide A  
+**Docking Pose:** Mode 1  
+**Docking Score:** −10.6 kcal/mol  
+**Visualization Software:** BIOVIA Discovery Studio Visualizer and PyMOL
+
+### Interacting Amino Acid Residues
+
+| Amino Acid Residue | Interaction Type |
+|---|---|
+| SER A:125 | Conventional Hydrogen Bond |
+| TYR A:124 | Conventional Hydrogen Bond |
+| TYR A:341 | Conventional Hydrogen Bond; Pi-Sigma |
+| VAL A:294 | Carbon Hydrogen Bond |
+| TRP A:86 | Alkyl/Pi-Alkyl |
+| TYR A:337 | Alkyl/Pi-Alkyl |
+| PHE A:338 | Alkyl/Pi-Alkyl |
+| TRP A:286 | Alkyl/Pi-Alkyl |
+
+### Preliminary Interpretation
+
+The 2D interaction diagram shows that Withanolide A forms conventional hydrogen bonds with SER125, TYR124 and TYR341. A carbon hydrogen bond is also observed with VAL294. Additional hydrophobic interactions, including alkyl and pi-alkyl interactions, involve TRP86, TYR337, PHE338 and TRP286. TYR341 also participates in a pi-sigma interaction.
+
+These interactions describe the predicted binding environment of Withanolide A within the AChE binding pocket.
+
+### 3D Interaction Visualization
+
+The three-dimensional docked complex was visualised using PyMOL. Withanolide A was positioned within the AChE binding pocket and surrounded by interacting amino acid residues. The displayed interaction distances provide a visual representation of the close contacts between the ligand and the protein. Individual distances have not been assigned to specific residues in this document.
+
+### Surface Property Visualizations
+
+Surface property visualisations were generated using BIOVIA Discovery Studio Visualizer to examine the chemical and surface characteristics of the Withanolide A–AChE binding environment. The following properties were examined:
+
+1. Aromatic interactions
+2. Hydrogen-bond properties
+3. Interpolated charge
+4. Hydrophobicity
+5. Ionizability
+6. Solvent-accessible surface (SAS)
+
+**Figures:** 2D interaction diagram, 3D docked-complex visualisation and six surface property visualisations.

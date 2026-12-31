@@ -1,0 +1,48 @@
+# QUERCETIN–AChE INTERACTION ANALYSIS
+
+**Target Protein:** Acetylcholinesterase (AChE)  
+**PDB ID:** 4EY7  
+**Receptor:** Chain A  
+**Ligand:** Quercetin  
+**Docking Pose:** Mode 1  
+**Docking Score:** −10.2 kcal/mol  
+**Visualization Software:** BIOVIA Discovery Studio Visualizer and PyMOL
+
+### Interacting Amino Acid Residues
+
+| Amino Acid Residue | Interaction Type |
+|---|---|
+| TYR A:72 | Conventional Hydrogen Bond |
+| ASP A:74 | Conventional Hydrogen Bond |
+| GLN A:71 | Conventional Hydrogen Bond |
+| TYR A:133 | Conventional Hydrogen Bond |
+| SER A:125 | Pi-Donor Hydrogen Bond |
+| ASN A:87 | Carbon Hydrogen Bond |
+| HIS A:447 | Pi-Donor Hydrogen Bond |
+| GLY A:448 | Pi-Donor Hydrogen Bond |
+| TYR A:124 | Pi-Pi Interaction |
+| TRP A:86 | Pi-Pi Interaction |
+| GLU A:202 | Unfavourable Acceptor–Acceptor Interaction |
+
+### Preliminary Interpretation
+
+The 2D interaction diagram shows that Quercetin forms conventional hydrogen bonds with TYR72, ASP74, GLN71 and TYR133. Carbon hydrogen bonding is observed with ASN87, while pi-donor hydrogen bonds involve SER125, HIS447 and GLY448. Additional pi-pi interactions are observed with TYR124 and TRP86. An unfavourable acceptor–acceptor interaction is also identified with GLU202.
+
+These interactions describe the predicted binding environment of Quercetin within the AChE binding pocket.
+
+### 3D Interaction Visualization
+
+The three-dimensional docked complex was visualised using PyMOL. Quercetin was positioned within the AChE binding pocket, showing its binding orientation and spatial arrangement relative to the surrounding amino acid residues.
+
+### Surface Property Visualizations
+
+Surface property visualisations were generated using BIOVIA Discovery Studio Visualizer to examine the chemical and surface characteristics of the Quercetin–AChE binding environment. The following properties were examined:
+
+1. Aromatic interactions (face and edge)
+2. Hydrogen-bond properties
+3. Interpolated charge
+4. Hydrophobicity
+5. Ionizability
+6. Solvent-accessible surface (SAS)
+
+**Figures:** 2D interaction diagram, 3D docked-complex visualisation and six surface property visualisations.

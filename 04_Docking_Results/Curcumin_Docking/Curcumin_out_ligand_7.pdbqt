@@ -1,0 +1,65 @@
+REMARK VINA RESULT:      -9.7      2.818      4.415
+REMARK  10 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O1_1  and  C12_12 
+REMARK    2  A    between atoms: O2_2  and  C13_13 
+REMARK    3  A    between atoms: O3_3  and  C18_18 
+REMARK    4  A    between atoms: O4_4  and  C19_19 
+REMARK    5  A    between atoms: C7_7  and  C16_16 
+REMARK    6  A    between atoms: C8_8  and  C17_17 
+REMARK    7  A    between atoms: C9_9  and  C21_21 
+REMARK    8  A    between atoms: C9_9  and  C20_20 
+REMARK    9  A    between atoms: C20_20  and  C24_24 
+REMARK   10  A    between atoms: C21_21  and  C25_25 
+ROOT
+HETATM    1  O1          0      -7.900 -41.861  28.518  1.00  0.00    -0.353 OA
+HETATM    2  C26         0      -7.885 -41.635  27.110  1.00  0.00     0.210 C 
+ENDROOT
+BRANCH   1   3
+HETATM    3  C12         0      -8.748 -42.820  28.983  1.00  0.00     0.102 A 
+HETATM    4  C18         0      -8.365 -43.659  30.029  1.00  0.00     0.099 A 
+HETATM    5  C22         0      -9.243 -44.637  30.497  1.00  0.00     0.040 A 
+HETATM    6  C14         0     -10.504 -44.776  29.917  1.00  0.00     0.014 A 
+HETATM    7  C7          0     -10.870 -43.935  28.879  1.00  0.00    -0.033 A 
+HETATM    8  C10         0     -10.009 -42.959  28.403  1.00  0.00     0.051 A 
+BRANCH   4   9
+HETATM    9  O3          0      -7.137 -43.531  30.604  1.00  0.00    -0.358 OA
+HETATM   10  H40         0      -6.477 -43.428  29.896  1.00  0.00     0.217 HD
+ENDBRANCH   4   9
+BRANCH   7  11
+HETATM   11  C16         0     -12.203 -44.083  28.267  1.00  0.00     0.015 C 
+HETATM   12  C24         0     -12.559 -43.562  27.085  1.00  0.00     0.051 C 
+BRANCH  12  13
+HETATM   13  C20         0     -13.942 -43.761  26.557  1.00  0.00     0.156 C 
+HETATM   14  O5          0     -14.619 -44.735  26.873  1.00  0.00    -0.293 OA
+BRANCH  13  15
+HETATM   15  C9          0     -14.429 -42.713  25.577  1.00  0.00     0.165 C 
+BRANCH  15  16
+HETATM   16  C21         0     -15.300 -43.232  24.450  1.00  0.00     0.156 C 
+HETATM   17  O6          0     -14.900 -44.055  23.630  1.00  0.00    -0.293 OA
+BRANCH  16  18
+HETATM   18  C25         0     -16.701 -42.716  24.423  1.00  0.00     0.051 C 
+HETATM   19  C17         0     -17.346 -42.443  25.565  1.00  0.00     0.015 C 
+BRANCH  19  20
+HETATM   20  C8          0     -18.729 -41.941  25.647  1.00  0.00    -0.033 A 
+HETATM   21  C11         0     -19.401 -41.611  24.481  1.00  0.00     0.051 A 
+HETATM   22  C13         0     -20.710 -41.134  24.559  1.00  0.00     0.102 A 
+HETATM   23  C19         0     -21.328 -40.996  25.801  1.00  0.00     0.099 A 
+HETATM   24  C23         0     -20.639 -41.332  26.966  1.00  0.00     0.040 A 
+HETATM   25  C15         0     -19.330 -41.808  26.889  1.00  0.00     0.014 A 
+BRANCH  22  26
+HETATM   26  O2          0     -21.374 -40.810  23.415  1.00  0.00    -0.353 OA
+HETATM   27  C27         0     -21.117 -41.615  22.265  1.00  0.00     0.210 C 
+ENDBRANCH  22  26
+BRANCH  23  28
+HETATM   28  O4          0     -22.607 -40.534  25.891  1.00  0.00    -0.358 OA
+HETATM   29  H41         0     -22.867 -40.154  25.034  1.00  0.00     0.217 HD
+ENDBRANCH  23  28
+ENDBRANCH  19  20
+ENDBRANCH  16  18
+ENDBRANCH  15  16
+ENDBRANCH  13  15
+ENDBRANCH  12  13
+ENDBRANCH   7  11
+ENDBRANCH   1   3
+TORSDOF 10

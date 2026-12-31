@@ -1,0 +1,37 @@
+**GALANTAMINE–AChE INTERACTION ANALYSIS**
+
+**Target Protein:** Acetylcholinesterase (AChE)  
+**PDB ID:** 4EY7  
+**Receptor:** Chain A  
+**Ligand:** Galantamine  
+**Docking Pose:** Mode 1  
+**Docking Score:** −10.5 kcal/mol  
+**Visualization Software:** BIOVIA Discovery Studio Visualizer
+
+### Interacting Amino Acid Residues
+
+| Amino Acid Residue | Interaction Type |
+|---|---|
+| SER A:203 | Conventional Hydrogen Bond |
+| HIS A:447 | Conventional Hydrogen Bond |
+| GLU A:202 | Unfavorable Acceptor–Acceptor |
+| TRP A:86 | Pi-Alkyl |
+| TRP A:236 | Pi-Alkyl |
+| PHE A:295 | Pi-Alkyl |
+| PHE A:297 | Pi-Alkyl |
+| TYR A:337 | Pi-Sigma |
+| PHE A:338 | Pi-Pi T-shaped |
+
+### Preliminary Interpretation
+
+The 2D interaction diagram shows that Galantamine forms conventional hydrogen bonds with SER203 and HIS447. Several aromatic and hydrophobic interactions are also observed involving TRP86, TRP236, PHE295, PHE297, TYR337 and PHE338. An unfavorable acceptor–acceptor interaction is observed with GLU202.
+
+These interactions describe the predicted binding environment of Galantamine within the AChE binding pocket.
+
+**Note:** Individual interaction distances have not been recorded because the values in the current 3D visualization are overlapping and not clearly readable.
+
+### 3D Interaction Visualization
+
+The 3D interaction visualization in BIOVIA Discovery Studio showed multiple close contacts between Galantamine and the surrounding AChE binding-pocket residues. Several distance labels were observed, including values in the approximately 2–3 Å range. These measurements support the presence of close ligand–protein contacts. Individual distances have not been assigned to specific residues because the labels overlap in the visualization.
+
+**Figures:** 2D interaction diagram and 3D interaction visualization with distances.

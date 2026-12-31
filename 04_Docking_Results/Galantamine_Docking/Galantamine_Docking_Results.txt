@@ -1,0 +1,16 @@
+
+GALANTAMINE MOLECULAR DOCKING RESULTS
+
+Target Protein: Acetylcholinesterase (AChE)
+PDB ID: 4EY7
+Receptor: Chain A
+Ligand: Galantamine
+
+Docking Software: AutoDock Vina 1.1.2
+Exhaustiveness: 8
+Grid Box: 22 × 22 × 22 Å
+
+Best Pose: Mode 1
+Best Docking Score: -10.5 kcal/mol
+
+Total Poses Generated: 5

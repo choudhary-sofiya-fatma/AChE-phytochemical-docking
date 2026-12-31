@@ -1,0 +1,35 @@
+# DONEPEZIL–AChE INTERACTION ANALYSIS
+
+**Target Protein:** Acetylcholinesterase (AChE)  
+**PDB ID:** 4EY7  
+**Receptor:** Chain A  
+**Ligand:** Redocked Donepezil (E20)  
+**Analysis Software:** BIOVIA Discovery Studio
+
+## 1. 2D Interaction Analysis
+
+The 2D interaction diagram showed several interactions between redocked Donepezil and the amino acid residues in the AChE binding pocket.
+
+| Residue | Interaction type | Distance |
+|---|---|---:|
+| PHE A:295 | Conventional hydrogen bond | 1.80 Å |
+| SER A:293 | Carbon hydrogen bond | 3.55 Å |
+| TRP A:286 | Pi-Sigma | 3.63 Å |
+| TYR A:341 | Pi-Sigma | 3.56 Å |
+| TYR A:72 | Pi-Alkyl | 4.60 Å |
+| TYR A:337 | Pi-Alkyl | 4.78 Å |
+| PHE A:338 | Pi-Alkyl | 5.14 Å |
+| HIS A:447 | Pi-Pi stacked | 5.49 Å |
+| TRP A:86 | Pi-Pi stacked | 4.12 Å |
+
+## 2. Interpretation
+
+The interaction analysis revealed hydrogen-bonding, pi-sigma, pi-alkyl and pi-pi stacked interactions between Donepezil and the AChE binding pocket. PHE A:295 formed a conventional hydrogen bond, while SER A:293 showed a carbon hydrogen bond. Additional aromatic and hydrophobic interactions involved TRP A:286, TYR A:341, TYR A:72, TYR A:337, PHE A:338, HIS A:447 and TRP A:86.
+
+These interactions indicate that Donepezil makes multiple contacts with residues in the AChE binding pocket.
+
+## 3. 3D Interaction Visualization
+
+The 3D interaction visualization with distance labels was generated in BIOVIA Discovery Studio to observe the spatial arrangement and close contacts between Donepezil and the surrounding AChE residues.
+
+**Figures:** 2D interaction diagram and 3D interaction visualization with distances.

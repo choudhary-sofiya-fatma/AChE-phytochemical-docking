@@ -1,0 +1,22 @@
+
+DONEPEZIL MOLECULAR DOCKING RESULTS
+
+Target Protein: Acetylcholinesterase (AChE)
+PDB ID: 4EY7
+Receptor: Chain A
+Ligand: Donepezil (E20)
+
+Docking Software: AutoDock Vina 1.1.2
+Exhaustiveness: 8
+Grid Box: 22 × 22 × 22 Å
+
+Best Pose: Mode 1
+Best Docking Score: -12.2 kcal/mol
+Total Poses Generated: 9
+
+REDOCKING VALIDATION
+
+Reference Ligand: Co-crystallised Donepezil
+RMSD Method: PyMOL rms_cur
+RMSD Value: 0.383 Å
+Validation Criteria: RMSD ≤ 2.0 Å
